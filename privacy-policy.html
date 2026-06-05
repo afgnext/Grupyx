@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#050505" />
+<meta name="description" content="Política de Privacidad de Grupyx. Qué datos recopilamos, cómo los usamos y tus derechos." />
+<title data-en="Privacy Policy — Grupyx">Política de Privacidad — Grupyx</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#050505;--ink:#fff;--ink-dim:rgba(255,255,255,.78);--ink-mute:rgba(255,255,255,.48);
+  --line:rgba(255,255,255,.08);
+  --neon-pink:#ff3da6;--neon-violet:#b14bff;--neon-blue:#4da3ff;
+  --grad-brand:linear-gradient(135deg,#ff3da6 0%,#b14bff 50%,#4da3ff 100%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth}
+body{min-height:100vh;position:relative;overflow-x:hidden;line-height:1.6}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+::selection{background:var(--neon-violet);color:#fff}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#000}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--neon-pink),var(--neon-violet),var(--neon-blue));border-radius:10px}
+
+/* Fondo aurora muy sutil */
+.bg-aurora{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden}
+.bg-aurora::before,.bg-aurora::after{
+  content:"";position:absolute;width:60vmax;height:60vmax;border-radius:50%;
+  filter:blur(140px);opacity:.18;mix-blend-mode:screen;
+}
+.bg-aurora::before{
+  background:radial-gradient(circle,var(--neon-violet),transparent 60%);
+  top:-15vmax;left:-15vmax;animation:floatA 28s ease-in-out infinite alternate;
+}
+.bg-aurora::after{
+  background:radial-gradient(circle,var(--neon-pink),transparent 60%);
+  bottom:-20vmax;right:-15vmax;animation:floatB 32s ease-in-out infinite alternate;
+}
+@keyframes floatA{from{transform:translate(0,0)}to{transform:translate(6vmax,4vmax) scale(1.08)}}
+@keyframes floatB{from{transform:translate(0,0)}to{transform:translate(-4vmax,-3vmax) scale(1.12)}}
+.bg-grain{
+  position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.04;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.6'/></svg>");
+}
+
+/* Nav */
+.legal-nav{
+  position:sticky;top:0;z-index:50;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 28px;
+  backdrop-filter:blur(18px) saturate(140%);
+  -webkit-backdrop-filter:blur(18px) saturate(140%);
+  background:rgba(5,5,5,.7);
+  border-bottom:1px solid var(--line);
+}
+.legal-logo{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk';font-weight:600}
+.legal-logo img{width:32px;height:32px;border-radius:8px;display:block}
+.legal-logo span{font-size:17px}
+.legal-logo .x{background:var(--grad-brand);-webkit-background-clip:text;background-clip:text;color:transparent}
+.legal-back{
+  font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--ink-mute);transition:color .2s;
+}
+.legal-back:hover{color:#fff}
+
+.lang-toggle{
+  display:inline-flex;align-items:center;
+  background:rgba(255,255,255,.04);border:1px solid var(--line);
+  border-radius:999px;padding:3px;gap:2px;backdrop-filter:blur(8px);
+}
+.lang-btn{
+  font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;
+  letter-spacing:.15em;padding:5px 9px;border-radius:999px;
+  color:var(--ink-mute);cursor:pointer;border:none;background:transparent;
+  transition:color .2s,background .2s,box-shadow .2s;
+}
+.lang-btn[aria-pressed="true"]{
+  background:var(--grad-brand);color:#fff;box-shadow:0 4px 12px rgba(177,75,255,.4);
+}
+.lang-btn:hover:not([aria-pressed="true"]){color:#fff}
+.nav-right{display:flex;align-items:center;gap:14px}
+
+/* Layout */
+.legal-page{
+  max-width:760px;margin:0 auto;padding:80px 28px 120px;
+}
+
+.legal-header{
+  text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px;
+  padding-bottom:50px;margin-bottom:60px;
+  border-bottom:1px solid var(--line);position:relative;
+}
+.legal-header::after{
+  content:"";position:absolute;left:50%;bottom:-1px;transform:translateX(-50%);
+  width:120px;height:1px;background:var(--grad-brand);box-shadow:0 0 20px rgba(177,75,255,.5);
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:'JetBrains Mono';font-size:11px;letter-spacing:.25em;text-transform:uppercase;
+  color:var(--ink-mute);padding:7px 14px;border-radius:999px;
+  border:1px solid var(--line);background:rgba(255,255,255,.02);backdrop-filter:blur(8px);
+}
+.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--neon-pink);box-shadow:0 0 12px var(--neon-pink)}
+.legal-header h1{
+  font-family:'Space Grotesk';font-weight:600;font-size:clamp(36px,5.5vw,56px);
+  letter-spacing:-0.025em;line-height:1.05;max-width:14ch;
+}
+.legal-header h1 .grad{background:var(--grad-brand);-webkit-background-clip:text;background-clip:text;color:transparent}
+.legal-header .updated{
+  font-family:'JetBrains Mono';font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-mute);
+}
+.legal-header .intro{
+  color:var(--ink-dim);max-width:55ch;font-size:16px;line-height:1.7;margin-top:6px;
+}
+
+/* Secciones */
+.legal-page section{
+  margin-bottom:46px;scroll-margin-top:90px;
+}
+.legal-page h2{
+  font-family:'Space Grotesk';font-weight:600;font-size:clamp(22px,2.5vw,28px);
+  letter-spacing:-.015em;line-height:1.2;margin-bottom:18px;
+  display:flex;align-items:baseline;gap:14px;
+}
+.legal-page h2 .num{
+  font-family:'JetBrains Mono';font-size:.55em;font-weight:500;letter-spacing:.05em;
+  background:var(--grad-brand);-webkit-background-clip:text;background-clip:text;color:transparent;
+  flex-shrink:0;min-width:2ch;
+}
+.legal-page p{
+  color:var(--ink-dim);font-size:15.5px;line-height:1.75;margin-bottom:14px;max-width:62ch;
+}
+.legal-page p:last-child{margin-bottom:0}
+.legal-page p b,.legal-page strong{color:#fff;font-weight:500}
+.legal-page ul{
+  list-style:none;margin:6px 0 14px;padding:0;display:flex;flex-direction:column;gap:10px;
+}
+.legal-page ul li{
+  color:var(--ink-dim);font-size:15.5px;line-height:1.65;padding:12px 16px;
+  background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:12px;
+  position:relative;padding-left:36px;
+  transition:border-color .2s,background .2s;
+}
+.legal-page ul li::before{
+  content:"";position:absolute;left:14px;top:50%;transform:translateY(-50%);
+  width:8px;height:8px;border-radius:50%;
+  background:var(--grad-brand);box-shadow:0 0 12px rgba(177,75,255,.6);
+}
+.legal-page ul li:hover{border-color:rgba(177,75,255,.3);background:rgba(177,75,255,.03)}
+.legal-page ul li b,.legal-page ul li strong{color:#fff;font-weight:600;margin-right:6px}
+.legal-page a.link{
+  color:#fff;border-bottom:1px solid rgba(177,75,255,.5);transition:border-color .2s,color .2s;
+}
+.legal-page a.link:hover{color:var(--neon-violet);border-bottom-color:var(--neon-violet)}
+
+.contact-card{
+  margin-top:14px;padding:24px 22px;border-radius:18px;
+  background:linear-gradient(135deg,rgba(177,75,255,.08),rgba(255,61,166,.04));
+  border:1px solid rgba(177,75,255,.25);
+  text-align:center;
+}
+.contact-card a{
+  display:inline-block;margin-top:10px;font-family:'Space Grotesk';font-weight:600;font-size:18px;
+  background:var(--grad-brand);-webkit-background-clip:text;background-clip:text;color:transparent;
+  transition:filter .2s;
+}
+.contact-card a:hover{filter:brightness(1.2)}
+
+/* Footer */
+.legal-footer{
+  border-top:1px solid var(--line);
+  padding:36px 28px;text-align:center;
+  background:rgba(0,0,0,.4);
+}
+.legal-footer p{
+  font-size:12.5px;color:var(--ink-mute);
+  font-family:'JetBrains Mono';letter-spacing:.1em;
+}
+.legal-footer a.home{
+  display:inline-flex;align-items:center;gap:8px;
+  margin-bottom:14px;padding:10px 22px;border-radius:999px;
+  border:1px solid var(--line);color:var(--ink-dim);font-size:13px;
+  transition:border-color .2s,color .2s,background .2s;
+}
+.legal-footer a.home:hover{
+  color:#fff;border-color:rgba(177,75,255,.4);background:rgba(177,75,255,.06);
+}
+
+@media (max-width:600px){
+  .legal-nav{padding:14px 18px}
+  .legal-logo span{font-size:15px}
+  .legal-back{display:none}
+  .legal-page{padding:50px 22px 80px}
+  .legal-header{padding-bottom:36px;margin-bottom:44px}
+  .legal-page section{margin-bottom:38px}
+  .legal-page h2{font-size:21px;gap:10px}
+  .legal-page p,.legal-page ul li{font-size:14.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;transition-duration:.2s !important}
+}
+</style>
+</head>
+<body>
+
+<div class="bg-aurora"></div>
+<div class="bg-grain"></div>
+
+<nav class="legal-nav">
+  <a href="/" class="legal-logo" aria-label="Grupyx">
+    <img src="LogoGrupyx.jpg" alt="" />
+    <span>Grupy<span class="x">x</span></span>
+  </a>
+  <div class="nav-right">
+    <a href="/" class="legal-back" data-en="← Back to home">← Volver al inicio</a>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
+      <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</nav>
+
+<main class="legal-page">
+
+  <header class="legal-header">
+    <span class="eyebrow"><span class="dot"></span><span data-en="LEGAL">LEGAL</span></span>
+    <h1 data-en='Privacy <span class="grad">Policy</span>'>Política de <span class="grad">Privacidad</span></h1>
+    <p class="updated" data-en="Last updated: May 2025">Última actualización: mayo 2025</p>
+    <p class="intro" data-en="GRUPYX respects your privacy. This policy explains what data we collect, how we use it and your rights. By using GRUPYX you accept these terms.">
+      GRUPYX respeta tu privacidad. Esta política explica qué datos recopilamos, cómo los usamos y tus derechos. Al usar GRUPYX aceptas estos términos.
+    </p>
+  </header>
+
+  <section id="data-collected">
+    <h2><span class="num">01</span><span data-en="Data we collect">Datos que recopilamos</span></h2>
+    <ul>
+      <li data-en="<b>Account:</b> email, nickname, sign-in method."><b>Cuenta:</b> email, apodo, método de inicio.</li>
+      <li data-en="<b>Location:</b> only while the app is active."><b>Ubicación:</b> solo mientras la app está activa.</li>
+      <li data-en="<b>Photos:</b> group selfies for your plans."><b>Fotos:</b> selfies de grupo para tus planes.</li>
+      <li data-en="<b>Voice:</b> transcribed to text for CelestIA — audio is never stored."><b>Voz:</b> transcrita a texto para CelestIA — el audio nunca se almacena.</li>
+      <li data-en="<b>Usage:</b> interactions, preferences and activity."><b>Uso:</b> interacciones, preferencias y actividad.</li>
+    </ul>
+  </section>
+
+  <section id="how-we-use">
+    <h2><span class="num">02</span><span data-en="How we use your data">Cómo usamos tus datos</span></h2>
+    <ul>
+      <li data-en="To connect you with compatible plans and people.">Para conectarte con planes y personas compatibles.</li>
+      <li data-en="To power CelestIA's recommendations.">Para las recomendaciones de CelestIA.</li>
+      <li data-en="To send match and message notifications.">Para enviar notificaciones de matches y mensajes.</li>
+      <li data-en="To improve the experience and prevent abuse.">Para mejorar la experiencia y prevenir abusos.</li>
+    </ul>
+  </section>
+
+  <section id="celestia-ai">
+    <h2><span class="num">03</span><span data-en="CelestIA and AI">CelestIA e IA</span></h2>
+    <p data-en="CelestIA builds a knowledge profile from your conversations, plans and chats. Audio is transcribed and discarded. Your profile is private and is never shared with other users.">
+      CelestIA crea un perfil de conocimiento a partir de tus conversaciones, planes y chats. El audio se transcribe y se descarta. Tu perfil es privado y nunca se comparte con otros usuarios.
+    </p>
+  </section>
+
+  <section id="storage-security">
+    <h2><span class="num">04</span><span data-en="Storage and security">Almacenamiento y seguridad</span></h2>
+    <p data-en="Your data is stored securely on Supabase. We use encryption in transit and at rest. Social data resets daily at 02:00 AM. Your CelestIA profile persists until you delete your account.">
+      Tus datos se almacenan de forma segura en Supabase. Usamos cifrado en tránsito y en reposo. Los datos sociales se reinician diariamente a las 02:00 AM. Tu perfil de CelestIA persiste hasta que elimines tu cuenta.
+    </p>
+  </section>
+
+  <section id="data-sharing">
+    <h2><span class="num">05</span><span data-en="Sharing data">Compartir datos</span></h2>
+    <p data-en="We don't sell your data. We only share it with:">No vendemos tus datos. Solo los compartimos con:</p>
+    <ul>
+      <li data-en="<b>Supabase:</b> database and authentication."><b>Supabase:</b> base de datos y autenticación.</li>
+      <li data-en="<b>OpenAI:</b> AI processing (no retention)."><b>OpenAI:</b> procesamiento IA (sin retención).</li>
+      <li data-en="<b>Apple/Google:</b> notification delivery."><b>Apple/Google:</b> entrega de notificaciones.</li>
+    </ul>
+    <p data-en="No data is shared with advertisers.">No se comparten datos con anunciantes.</p>
+  </section>
+
+  <section id="your-rights">
+    <h2><span class="num">06</span><span data-en="Your rights">Tus derechos</span></h2>
+    <p data-en="You can:">Puedes:</p>
+    <ul>
+      <li data-en="Access your data from CelestIA's summary.">Acceder a tus datos desde el resumen de CelestIA.</li>
+      <li data-en="Delete your account and all your data at any time.">Eliminar tu cuenta y todos tus datos en cualquier momento.</li>
+      <li data-en="Disable notifications in your device settings.">Desactivar notificaciones en los ajustes del dispositivo.</li>
+      <li data-en="Request a copy of your data by contacting us.">Solicitar una copia de tus datos contactándonos.</li>
+    </ul>
+  </section>
+
+  <section id="photos-media">
+    <h2><span class="num">07</span><span data-en="Photos and media">Fotos y medios</span></h2>
+    <p data-en="Photos are stored securely and are only used to display plans. Screenshots are blocked in social areas. Photos are deleted when plans expire or when the account is deleted.">
+      Las fotos se almacenan de forma segura y solo se usan para mostrar planes. Las capturas de pantalla están bloqueadas en áreas sociales. Las fotos se eliminan cuando los planes expiran o se elimina la cuenta.
+    </p>
+  </section>
+
+  <section id="location-data">
+    <h2><span class="num">08</span><span data-en="Location data">Datos de ubicación</span></h2>
+    <p data-en="Location is only used while the app is active. We don't track your location in the background. You can revoke access in your device settings.">
+      La ubicación solo se usa mientras la app está activa. No rastreamos tu ubicación en segundo plano. Puedes revocar el acceso en los ajustes de tu dispositivo.
+    </p>
+  </section>
+
+  <section id="age">
+    <h2><span class="num">09</span><span data-en="Age requirements">Requisitos de edad</span></h2>
+    <p data-en="GRUPYX is for users 18 and older. We don't collect data from minors. If we discover a minor's account, it will be deleted.">
+      GRUPYX es para mayores de 18 años. No recopilamos datos de menores. Si descubrimos una cuenta de un menor, será eliminada.
+    </p>
+  </section>
+
+  <section id="changes">
+    <h2><span class="num">10</span><span data-en="Changes to this policy">Cambios en esta política</span></h2>
+    <p data-en="We may update this policy. Significant changes will be communicated through the app. Continued use after the changes implies acceptance.">
+      Podemos actualizar esta política. Los cambios significativos se comunicarán a través de la app. El uso continuado tras los cambios implica aceptación.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2><span class="num">∞</span><span data-en="Contact">Contacto</span></h2>
+    <p data-en="If you have questions about this policy or about your data, contact us at:">
+      Si tienes preguntas sobre esta política o tus datos, contáctanos en:
+    </p>
+    <div class="contact-card">
+      <a href="mailto:contacto@grupyx.com">contacto@grupyx.com</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="legal-footer">
+  <a href="/" class="home" data-en="← Back to Grupyx">← Volver a Grupyx</a>
+  <p>© <span id="year"></span> Grupyx</p>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ===========================================================
+   I18N — sistema bilingüe ES/EN
+   =========================================================== */
+(function(){
+  const STORAGE_KEY = 'grupyx-lang';
+  const btns = document.querySelectorAll('.lang-btn');
+
+  function applyLang(lang){
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-en]').forEach(el => {
+      if (el.dataset.es === undefined) el.dataset.es = el.innerHTML;
+      el.innerHTML = (lang === 'en') ? el.dataset.en : el.dataset.es;
+    });
+    const titleEl = document.querySelector('title');
+    if (titleEl && titleEl.dataset.en) {
+      if (!titleEl.dataset.es) titleEl.dataset.es = titleEl.textContent;
+      titleEl.textContent = (lang === 'en') ? titleEl.dataset.en : titleEl.dataset.es;
+    }
+    btns.forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang ? 'true' : 'false'));
+    const yEl = document.getElementById('year');
+    if (yEl) yEl.textContent = new Date().getFullYear();
+    localStorage.setItem(STORAGE_KEY, lang);
+  }
+
+  btns.forEach(b => b.addEventListener('click', () => applyLang(b.dataset.lang)));
+
+  const stored = localStorage.getItem(STORAGE_KEY);
+  const browser = (navigator.language || 'es').toLowerCase().slice(0,2);
+  applyLang(stored || (browser === 'en' ? 'en' : 'es'));
+})();
+</script>
+</body>
+</html>
