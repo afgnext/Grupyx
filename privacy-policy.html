@@ -149,7 +149,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
   transition:border-color .2s,background .2s;
 }
 .legal-page ul li::before{
-  content:"";position:absolute;left:14px;top:50%;transform:translateY(-50%);
+  content:"";position:absolute;left:14px;top:20px;
   width:8px;height:8px;border-radius:50%;
   background:var(--grad-brand);box-shadow:0 0 12px rgba(177,75,255,.6);
 }
@@ -232,7 +232,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
   <header class="legal-header">
     <span class="eyebrow"><span class="dot"></span><span data-en="LEGAL">LEGAL</span></span>
     <h1 data-en='Privacy <span class="grad">Policy</span>'>Política de <span class="grad">Privacidad</span></h1>
-    <p class="updated" data-en="Last updated: May 2025">Última actualización: mayo 2025</p>
+    <p class="updated" data-en="Last updated: June 2026">Última actualización: junio 2026</p>
     <p class="intro" data-en="GRUPYX respects your privacy. This policy explains what data we collect, how we use it and your rights. By using GRUPYX you accept these terms.">
       GRUPYX respeta tu privacidad. Esta política explica qué datos recopilamos, cómo los usamos y tus derechos. Al usar GRUPYX aceptas estos términos.
     </p>
@@ -260,10 +260,24 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
   </section>
 
   <section id="celestia-ai">
-    <h2><span class="num">03</span><span data-en="CelestIA and AI">CelestIA e IA</span></h2>
-    <p data-en="CelestIA builds a knowledge profile from your conversations, plans and chats. Audio is transcribed and discarded. Your profile is private and is never shared with other users.">
-      CelestIA crea un perfil de conocimiento a partir de tus conversaciones, planes y chats. El audio se transcribe y se descarta. Tu perfil es privado y nunca se comparte con otros usuarios.
+    <h2><span class="num">03</span><span data-en="CelestIA and Artificial Intelligence">CelestIA e Inteligencia Artificial</span></h2>
+    <p data-en="GRUPYX uses artificial intelligence through OpenAI to power CelestIA and for content moderation. We're fully transparent about it:">
+      GRUPYX utiliza inteligencia artificial a través de OpenAI para potenciar CelestIA y para la moderación de contenido. Somos totalmente transparentes sobre ello:
     </p>
+    <ul>
+      <li data-en="<b>What data we send to OpenAI:</b> the descriptions of your plans (text and transcribed voice notes), your interests and preferences, and your answers to CelestIA's personality questionnaire. For moderation, when a user reports a plan, we send the text of the reported plan to evaluate whether it breaks our rules.">
+        <b>Qué datos enviamos a OpenAI:</b> las descripciones de tus planes (texto y notas de voz transcritas), tus intereses y preferencias, y tus respuestas del cuestionario de personalidad de CelestIA. Para la moderación, cuando un usuario reporta un plan, enviamos el texto del plan reportado para evaluar si infringe nuestras normas.
+      </li>
+      <li data-en="<b>What we NEVER send:</b> your real name, email, photos, contact list, or your exact location.">
+        <b>Qué NO enviamos nunca:</b> tu nombre real, email, fotos, lista de contactos ni tu ubicación exacta.
+      </li>
+      <li data-en="<b>Third-party protection:</b> OpenAI does not use the data sent through its API to train its models, and offers data protection equivalent to that described in this policy. Audio is transcribed to text and discarded; it is never stored. Your CelestIA profile is private and is never shared with other users.">
+        <b>Protección por parte de terceros:</b> OpenAI no utiliza los datos enviados a través de su API para entrenar sus modelos, y ofrece una protección de datos equivalente a la descrita en esta política. El audio se transcribe a texto y se descarta; nunca se almacena. Tu perfil de CelestIA es privado y nunca se comparte con otros usuarios.
+      </li>
+      <li data-en="<b>Your control:</b> AI processing only happens with your explicit consent. You're asked to accept before activating CelestIA, and you can withdraw that consent at any time from the app's settings. If you decline or withdraw, you can still use all other GRUPYX features, including manual matching and chat.">
+        <b>Tu control:</b> el procesamiento con IA solo ocurre con tu consentimiento explícito. Se te pide aceptar antes de activar CelestIA, y puedes retirar ese consentimiento en cualquier momento desde los ajustes de la app. Si lo rechazas o lo retiras, puedes seguir usando todas las demás funciones de GRUPYX, incluido el match manual y el chat.
+      </li>
+    </ul>
   </section>
 
   <section id="storage-security">
@@ -278,7 +292,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
     <p data-en="We don't sell your data. We only share it with:">No vendemos tus datos. Solo los compartimos con:</p>
     <ul>
       <li data-en="<b>Supabase:</b> database and authentication."><b>Supabase:</b> base de datos y autenticación.</li>
-      <li data-en="<b>OpenAI:</b> AI processing (no retention)."><b>OpenAI:</b> procesamiento IA (sin retención).</li>
+      <li data-en='<b>OpenAI:</b> AI processing for CelestIA and content moderation. Does not retain data or use it to train its models. Offers protection equivalent to ours. More info at <a class="link" href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">openai.com/policies/privacy-policy</a>.'><b>OpenAI:</b> procesamiento de IA para CelestIA y moderación de contenido. No retiene los datos ni los usa para entrenar sus modelos. Ofrece protección equivalente a la nuestra. Más información en <a class="link" href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">openai.com/policies/privacy-policy</a>.</li>
       <li data-en="<b>Apple/Google:</b> notification delivery."><b>Apple/Google:</b> entrega de notificaciones.</li>
     </ul>
     <p data-en="No data is shared with advertisers.">No se comparten datos con anunciantes.</p>
