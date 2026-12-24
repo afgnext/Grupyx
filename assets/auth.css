@@ -1,0 +1,24 @@
+.auth-page{min-height:100svh;display:grid;place-items:center;padding:2rem 1.25rem}
+.auth-card{width:min(100%,28rem);background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(1.5rem,6vw,2.75rem)}
+.auth-content{margin-top:2rem}
+.auth-card h1{font-size:2.25rem}
+.auth-card p{margin-top:.9rem;color:var(--graphite)}
+.auth-card form{margin-top:1.5rem}
+.auth-card label+*{margin-bottom:1rem}
+.auth-card .btn{width:100%;min-height:3.1rem;margin-top:.5rem}
+.auth-card .btn:disabled{background:var(--mist);color:var(--graphite);cursor:not-allowed}
+.auth-card .btn.loading{opacity:.6}
+.auth-card p.form-error{color:#b3123c;font-weight:600}
+.input-wrap{position:relative}
+.input-wrap input{padding-right:3.25rem!important}
+.toggle-pw{position:absolute;inset:0 0 0 auto;width:3rem;display:grid;place-items:center;background:none;border:0;color:var(--graphite);cursor:pointer}
+.toggle-pw svg{width:22px}
+.pw-checks{margin:.25rem 0 1rem;color:var(--graphite)}
+.pw-checks li::before{content:'○';margin-right:.5rem}
+.pw-checks .ok{color:#14703c}.pw-checks .ok::before{content:'✓'}
+.icon-circle{display:grid;place-items:center;width:3.25rem;height:3.25rem;margin-bottom:1.25rem;border-radius:50%;background:var(--violet);color:#fff;font-size:1.5rem}
+.icon-error{background:#b3123c}
+.link-btn{padding:0;border:0;background:none;color:var(--violet);font:inherit;font-weight:600;text-decoration:underline;cursor:pointer}
+.auth-back{display:inline-block;margin-top:1.75rem;padding:.5rem 0;font-weight:500}
+.auth-card .lang{margin:.5rem 0 -.75rem -.5rem}
+[hidden]{display:none!important}
